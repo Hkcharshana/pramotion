@@ -8,7 +8,6 @@ Official single-file promotional landing page for **Neosys Medicare (Pvt) Ltd** 
 - `index.html` – Root entry redirect for static branch-based GitHub Pages
 - `server.py` – Lightweight Python localhost server (`http://localhost:8080/`)
 - `start_localhost.bat` – Windows one-click launcher for local preview
-- `.github/workflows/pages.yml` – GitHub Actions workflow for automated GitHub Pages deployment
 
 ## Run Locally (Localhost)
 
@@ -20,14 +19,6 @@ python server.py --port 8080 --open
 
 Then open [http://localhost:8080/](http://localhost:8080/).
 
-## Push to GitHub
+## GitHub Pages
 
-1. Create a new empty repository on GitHub (do **not** initialize with README/gitignore).
-2. Connect and push your `main` branch:
-
-```bash
-git remote add origin https://github.com/<your-username>/<your-repo>.git
-git push -u origin main
-```
-
-3. To publish live with **GitHub Pages**, go to **Settings → Pages → Source** and choose **GitHub Actions** (or **Deploy from a branch → `main` / `/ (root)`**).
+To publish live with **GitHub Pages**, go to **Settings → Pages → Source** and choose **Deploy from a branch → `main` / `/ (root)`**.
